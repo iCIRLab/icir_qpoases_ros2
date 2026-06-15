@@ -1,14 +1,14 @@
 <?xml version="1.0"?>
 <package format="3">
-  <name>kimm_qpoases</name>
+  <name>icir_qpoases</name>
   <version>1.0.0</version>
   <description>
-    QPoases for KIMM
+    QPoases for icir
   </description>
   
   <license>BSD</license>
-  <author>Sanghyun Kim</author>
-  <maintainer email="kim87@kimm.re.kr">Sanghyun Kim</maintainer>
+  <author>Jinseong Park</author>
+  <maintainer email="js.park@cnu.ac.kr">Jinseong Park</maintainer>
 
   <build_depend>git</build_depend>
   <!-- The following tags are recommended by REP-136 -->

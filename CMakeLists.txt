@@ -1,8 +1,8 @@
 cmake_minimum_required(VERSION 3.0.2)
 
-SET(PROJECT_NAME kimm_qpoases)
-SET(PROJECT_DESCRIPTION "qpOASES for KIMM")
-SET(PROJECT_URL "https://github.com/ggory15/KIMM_qpOASES")
+SET(PROJECT_NAME icir_qpoases)
+SET(PROJECT_DESCRIPTION "qpOASES for icir Lab in CNU")
+SET(PROJECT_URL "https://github.com/iCIRLab/icir_qpOASES")
 
 SET(CXX_DISABLE_WERROR TRUE)
 SET(CMAKE_VERBOSE_MAKEFILE TRUE)
