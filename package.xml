@@ -7,8 +7,8 @@
   </description>
   
   <license>BSD</license>
-  <author>Jinseong Park</author>
-  <maintainer email="js.park@cnu.ac.kr">Jinseong Park</maintainer>
+  <maintainer email="davi0806@naver.com">Hamin Jang</maintainer>
+  <author email="js.park@cnu.ac.kr">Jinseong Park</author>
 
   <build_depend>git</build_depend>
 
